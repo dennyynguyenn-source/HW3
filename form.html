@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denny’s Coffee Co. - Order Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Denny’s Coffee Co.</h1>
+    <h2>Order Form</h2>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="form.html">Order Form</a>
+    </nav>
+  </header>
+
+  <main>
+    <p>
+      Fill out the form below and click Submit. This page is used to demonstrate input + submit button styling.
+    </p>
+
+    <form action="#" method="POST">
+      <p>
+        <label for="fullName">Full name:</label><br />
+        <input type="text" id="fullName" name="fullName" required />
+      </p>
+
+      <p>
+        <label for="drink">Drink:</label><br />
+        <select id="drink" name="drink" required>
+          <option value="">-- Select --</option>
+          <option value="latte">Denny’s Latte</option>
+          <option value="coldbrew">Denny’s Cold Brew</option>
+          <option value="americano">Denny’s Americano</option>
+          <option value="mocha">Denny’s Mocha</option>
+        </select>
+      </p>
+
+      <p>
+        <label>Size:</label><br />
+        <input type="radio" id="small" name="size" value="small" required />
+        <label for="small">Small</label><br />
+
+        <input type="radio" id="medium" name="size" value="medium" />
+        <label for="medium">Medium</label><br />
+
+        <input type="radio" id="large" name="size" value="large" />
+        <label for="large">Large</label>
+      </p>
+
+      <p>
+        <label for="notes">Notes:</label><br />
+        <textarea id="notes" name="notes" rows="4" cols="30"
+          placeholder="Any special requests?"></textarea>
+      </p>
+
+      <p>
+        <input type="submit" value="Submit Order" />
+      </p>
+    </form>
+
+    <p>
+      Tip: click this link, then come back and click it again to see the “visited” styling:
+      <a href="https://www.netlify.com/" target="_blank" rel="noopener">Netlify</a>
+    </p>
+  </main>
+
+  <footer>
+    <p>Denny’s Coffee Co. (Fictitious) — IS 445/545 HW3</p>
+  </footer>
+</body>
+</html>
